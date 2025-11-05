@@ -1,6 +1,6 @@
 # About Me
 
-Isaac Taschimowitz | isaac.taschimowitz@gmail.com | CV available on request
+Isaac Taschimowitz | isaac.taschimowitz@gmail.com
 <!-- 
 ### PhD Research
 
