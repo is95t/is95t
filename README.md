@@ -1,6 +1,8 @@
 # About Me
 
 Isaac Taschimowitz | isaac.taschimowitz@gmail.com
+
+![GitHub Snake](https://raw.githubusercontent.com/is95t/is95t/output/github-snake.svg)
 <!-- 
 ### PhD Research
 
